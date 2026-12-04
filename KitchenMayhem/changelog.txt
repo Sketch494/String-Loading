@@ -1,0 +1,23 @@
+# Kitchen Mayhem change log
+# Newest first. "## " starts an update, "- " lines are what changed.
+
+## Recipes, tools and a new look (December 2026)
+- Your restaurant starts with burgers and fries. Buy more recipes on the shop TV: eggs, steak, rice, soups, mashed potatoes and baked potatoes.
+- Guests only order what is on your menu, and a recipe's food only shows up in the kitchen once you buy it.
+- You start with one knife, one spatula and one spoon, all on the new utensil counter. Buy more on the Equipment tab, up to 6 of each.
+- Waiters can see what each guest ordered: a small picture under the table's icon.
+- A new look for the intro and the message that tells you your job.
+- The HUD is gone: no more day, clock, job or money on your screen, and no HUD switch in Settings. Paydays and deliveries still come up as a short notice, and the restaurant's money is on the shop TV.
+- Pans and pots no longer go through each other on the stove.
+- Things are no longer put down half on a tray or a cutting board.
+- A tip button on the supporters board (coming soon).
+- This change log, in the menu.
+- VRChat's log file now notes your job (given, changed or taken away, and why), the shift opening and closing, the host, paydays and what the host buys. Every line starts with [Kitchen Mayhem].
+
+## VR and fixes (December 2026)
+- VR: things sit properly in your hands, the HUD is a small card in the top left of your view, and you open the menu by looking at your wrist like a watch.
+- VR players watch the burn-down cutscene on a big screen.
+- A fry box can go on a table without a plate.
+- Table numbers are gone.
+- With roles locked, only the chef can pick up the knife and the other cooking tools.
+- The TVs go dark when the restaurant burns down, and the order TV's icon is fixed.
