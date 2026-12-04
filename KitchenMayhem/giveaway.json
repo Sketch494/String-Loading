@@ -3,7 +3,7 @@
   "pool": "kitchen-mayhem-2026",
   "total": 25,
   "left": 25,
-  "open": false,
-  "phase": "soon",
-  "updated": "2026-12-04T00:00:00.000Z"
+  "open": true,
+  "phase": "open",
+  "updated": "2026-12-04T23:53:07.000Z"
 }
