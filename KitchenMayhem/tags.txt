@@ -1,0 +1,16 @@
+# Kitchen Mayhem tag file. The world loads it once when it starts (KC_Strings, slot 0), so a change here reaches every new
+# instance without a world upload. Lines starting with # are notes. Upper or lower case doesn't matter in the word lists.
+#
+# [rusk]     VRChat display names that get the hidden Rusk tag, one per line (upper or lower case doesn't matter).
+#            Sketch494 also has it built into the world.
+# [blocked]  more words a custom tag may not contain (the world already has its own list). Gaps, repeated letters and number
+#            look-alikes (0 for o, 3 for e, $ for s...) are undone before checking, so "F U U C K" and "fu.ck" are caught by
+#            "fuck"; other spellings ("fvck") need their own line here.
+# [allowed]  harmless words that have a blocked word inside them (grape has "rape" in it), taken out before the check.
+
+[rusk]
+Sketch494
+
+[blocked]
+
+[allowed]

@@ -6,68 +6,53 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - In an update: "### " and "#### " headers, "- " points (two spaces in front for a point under a point), "1. " numbered
   points, "> " a quote, "---" a line across, **bold**, *italic*, ~~struck out~~, `code`, [text](link) (VRChat can't open links).
 - Pictures on their own line: ![caption](images/1.png). Put the files in the images folder next to this one, named 1.png
-  to 16.png, at most 2048 x 2048. They load through GitHub Pages, which has to be on for this repository.
+  to 16.png, at most 2048 x 2048. They load through GitHub Pages, which has to be on for this repository (VRChat only loads pictures
+  from *.github.io). The same files in ChangeLog/images in the Unity project are built into the world and show even without Pages
+  (Kitchen Cooks > Build change log pictures).
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
-## Fire safety, bank loans and new faces (December 2026)
+## Grand opening (December 2026)
 
 ![Kitchen Mayhem](images/1.png)
 
-### New
-- **Fire extinguisher:** it hangs on the kitchen's back wall. Water won't put out an oil fire in the fryer, so grab the extinguisher and spray it.
-- **Bank loans:** if the restaurant runs out of food and can't afford more, the bank lends you the money and the boxes come to the back gate. Half of each payday pays it back, and the shop TV shows what you still owe.
-- **Warning signs:** a "!" and a short line show up when something needs you, like the sewer backing up (with one over the way down to the valve), a drain clogging up or the sink running over.
-- **14 new guests** with their own looks.
-- The undercover cops now walk around the restaurant and chat between tables, with new animations.
+### The doors are open!
+Welcome to **Kitchen Mayhem**, a restaurant you run with your friends. Cook, serve, keep the place clean, and try not to burn it down. Made by Sketch494 & Velvet Zero.
 
-### Changed
-- **The bus boy job is gone:** jobs are now shared between cooks and waiters, and everyone can wash up, even when the host locks jobs.
-- New restaurants start with more sensible amounts of food.
-- Crickets are quieter, and muffled when you're inside.
-- The TVs are much easier to read.
-- The host's name on the order TV is easier to see, and the crew list sits a little higher.
-- WASD no longer scrolls the menu.
+### How a shift works
+- Head to the kitchen and press **Ready**. Once everyone is ready, the host opens the restaurant and everyone gets a job: cook or waiter.
+- Guests come in, queue up and sit down, one order per table. Waiters take the order, bring the food out and pick up the cash.
+- Everyone washes up. Dirty dishes, full bin bags and a full dumpster all slow you down.
+- The host closes up at the end of the day, the guests head home, and payday comes in.
+- Joined late? You jump in the next time the host opens.
 
-### Fixed
-- Two dishes now fit on one table.
-- You can put the sink's plug in even with dishes in the sink.
-- You can take dishes out of the sink whatever your job.
-- The cops leave when the restaurant burns down, and no money is left on the tables afterwards.
+### The food
+- You start with **burgers and fries**. Buy **eggs, steak, rice, soups, mashed potatoes and baked potatoes** on the shop TV.
+- Flip patties and steaks, cut on the boards, fill pots at the sink, and keep an eye on the fryer.
+- Six burners on every stove, and a knife, a spatula and a spoon to start. Buy more tools on the Equipment tab.
 
-## Recipes, tools and a new look (December 2026)
+### Keeping it running
+- **Fires:** water puts out most of them, but an oil fire in the fryer needs the extinguisher on the back wall.
+- **Floods and drains:** leave a tap running and the floor floods. Drains clog, the sewer backs up, and a sign shows where the valve is.
+- **Deliveries:** the host buys food, the boxes come to the pallets by the back gate, and you unpack them at the food's shelf. A box left outside or untouched for 5 minutes goes back on its pallet.
+- **The bank has your back:** if food runs out and there's no money to buy more, the bank lends it. Half of each payday pays it back.
+- **Upgrades:** faster burners, a bigger bin bag, better scrubbing and more on the shop TV.
 
-![Kitchen Mayhem](images/1.png)
+### Watch out
+- **Dine and dash:** some guests walk out without paying, and undercover cops wander the dining room.
+- **Reviews:** every table rates you from 1 to 5 stars for speed and cleanliness. The rating is on the order TV.
+- **The health inspector:** he scores the restaurant from 1 to 10. Score 2 or less and it's condemned.
+- **Burn it down:** let it get bad enough and the whole restaurant goes up in flames, with its own cutscene. Then it's a fresh start.
 
-### New
-- **Recipes:** your restaurant starts with burgers and fries. Buy eggs, steak, rice, soups, mashed potatoes and baked potatoes on the shop TV.
-- Guests only order what is on your menu, and a recipe's food only shows up in the kitchen once you buy it.
-- **Tools:** one knife, one spatula and one spoon to start, all on the new utensil counter. Buy more on the Equipment tab, up to 6 of each.
-- Waiters can see what each guest ordered: a small picture under the table's icon.
-- A tip button on the supporters board *(coming soon)*.
-- This change log, in the menu.
-- VRChat's log file now notes your job (given, changed or taken away, and why), the shift opening and closing, the host, paydays and what the host buys. Every line starts with `[Kitchen Mayhem]`.
+### Make it yours
+- **24 achievements** to unlock, some of them hidden.
+- **Extras** with VRChat Credits: bigger restaurants, forever upgrades, fun modes, roleplay mode (Off the Clock), and **tags** over your head. Try a tag on before you buy it.
+- **Decorations:** Christmas, Halloween and wallpapers for the restaurant on the shop TV.
+- The **supporters' board** in the dining room has the names of everyone who got an extra or left a tip, in chalk.
 
-### Changed
-- A new look for the intro and the message that tells you your job.
-- **The HUD is gone:** no more day, clock, job or money on your screen, and no HUD switch in Settings.
-  - Paydays and deliveries still come up as a short notice.
-  - The restaurant's money is on the shop TV.
+### For everyone
+- Plays on PC, in VR and on Quest. In VR you can flip, cut and fill with your hands, and open the menu by looking at your wrist.
+- **11 languages:** English, Spanish, French, German, Portuguese, Italian, Dutch, Japanese, Simplified Chinese, Traditional Chinese and Korean.
+- Sound settings for music, ambience, the kitchen, guests and menus, and How to play in the menu if you get stuck.
 
-### Fixed
-- Pans and pots no longer go through each other on the stove.
-- Things are no longer put down half on a tray or a cutting board.
-- The rice tray no longer sinks into its shelf.
-- Guests' icons float above their heads instead of in them.
-
-## VR and fixes (December 2026)
-
-### VR
-- Things sit properly in your hands, the HUD is a small card in the top left of your view, and you open the menu by looking at your wrist like a watch.
-- VR players watch the burn-down cutscene on a big screen.
-
-### Fixed
-- A fry box can go on a table without a plate.
-- Table numbers are gone.
-- With roles locked, only the chef can pick up the knife and the other cooking tools.
-- The TVs go dark when the restaurant burns down, and the order TV's icon is fixed.
+> Thanks for coming in. Now get cooking!
