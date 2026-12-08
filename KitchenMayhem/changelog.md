@@ -12,6 +12,18 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Your kitchen, your menu (December 8, 2026)
+
+### Your menu
+- **Pick what's on the menu.** On the shop TV's Recipes tab, the host clicks a recipe they've bought to take it off the menu or put it back. Guests only order what's on it, and at least one dish always stays on. *Suggested by Psycho_Mei.*
+
+### Your kitchen
+- **Move the cutting boards.** With nothing in your hands, hold both grips on a board for 5 seconds in VR, or hold the click on it on desktop. Once it's up it carries like anything else from the kitchen, and the see-through preview shows where it will go. Only an empty board can be picked up. *Suggested by Psycho_Mei.*
+- While you carry a board or a delivery box, you can't pick up anything else.
+
+### Money
+- **Closing no longer empties the restaurant's bank.** A food loan from the bank is now paid back with half of what each table pays, as they pay, instead of all at once when you close. The order screen shows what's still owed. *Thanks to Psycho_Mei for the report.*
+
 ## More on the menu (December 7, 2026)
 
 ![Kitchen Mayhem](images/2.png)
