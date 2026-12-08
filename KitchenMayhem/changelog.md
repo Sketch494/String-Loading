@@ -12,6 +12,18 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Meet Crust (December 8, 2026)
+
+### A new regular
+- **Crust** comes in on his own twice a day and sits at whichever small table is free. He always wants the same thing: a burger with as many patties as it can hold, six of them between the buns, and he'll tell you so himself.
+- He chats while he waits, asks where his food is when it's taking a while, and lets you know when a dish isn't what he asked for. He's patient, though: six patties take time.
+- Get his burger exactly right and he leaves a **big tip**, at least as much as the whole bill.
+- Don't want him in? **Kick him out.** Before he orders, click him to take his order, or right click on desktop (grip in VR) to send him away. Once he has ordered, clicking him sends him away.
+
+### Achievements
+- **2 new achievements**, 33 in all. One of them is hidden. The other, **Play with the Dev**, is yours for playing in the same instance as Sketch494.
+- The Achievements page fits 9 cards to a row now.
+
 ## Your kitchen, your menu (December 8, 2026)
 
 ### Your menu
