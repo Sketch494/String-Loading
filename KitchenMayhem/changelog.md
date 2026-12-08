@@ -35,7 +35,7 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - **Roleplay mode (Off the Clock)** has its own Order tab in the menu, unlocks every recipe and a full set of tools, and can only be turned on while the restaurant is closed.
 
 ### Extras and tags
-- The shop TV has the **Extras** tab now, the same one as in the menu, and a **Discord** button.
+- The shop TV has the **Extras** tab now, the same one as in the menu, and a **Discord** button. A **NEW!** sticker shows where it is until you open it.
 - A new tag: **CAT**, with its own cat icon.
 - The **custom tag** has a colour picker, and every tag has size and height sliders. Tags sit under your VRChat name plate.
 - Custom tags save properly and stay in the text box while you type, and they can't pretend to be staff, the team or a special tag.
