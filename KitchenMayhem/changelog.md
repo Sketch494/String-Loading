@@ -12,6 +12,46 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## More on the menu (December 7, 2026)
+
+![Kitchen Mayhem](images/2.png)
+
+### New food
+- **Bacon, sausages, chicken, onion rings, ribs, pizza, tacos, wraps and omelettes** are on the shop TV.
+- **Cookies** with a full recipe: flour, sugar, butter and chocolate chips.
+- **Pizza** needs a rolling pin, boiled tomato sauce and grated cheese. The toppings go on in any order.
+- Fry chicken and onion rings in the fryer, and stack bacon and sausages until they cook through.
+- Stack burger patties into a tower. How high can you go?
+
+### In the kitchen
+- **Washing up** is a timing game now, like cutting.
+- Markers show when a pot needs a stir or food needs a flip.
+- Carrying a delivery box or the extinguisher fills your hands.
+- Tables have place settings, and a group that only got part of its order eats what came.
+- **Don't fry the fire extinguisher.** Just don't.
+
+### Restaurants and roleplay
+- A new **Restaurant** tab on the shop TV: the host can move up to the Corner Kitchen ($1,500) or the Golden Ladle ($4,000) with the restaurant's money.
+- **Roleplay mode (Off the Clock)** has its own Order tab in the menu, unlocks every recipe and a full set of tools, and can only be turned on while the restaurant is closed.
+
+### Extras and tags
+- The shop TV has the **Extras** tab now, the same one as in the menu, and a **Discord** button.
+- A new tag: **CAT**, with its own cat icon.
+- The **custom tag** has a colour picker, and every tag has size and height sliders. Tags sit under your VRChat name plate.
+- Custom tags save properly and stay in the text box while you type, and they can't pretend to be staff, the team or a special tag.
+- The **#1 Employee** tag can't be bought: it's earned with achievements.
+- Confetti pops when you buy an extra.
+
+### Achievements
+- **6 new achievements** for time spent in Kitchen Mayhem and for coming back, plus **Patty Tower**: 31 in all.
+
+### Smoother and quieter
+- The graphics presets set the effect quality, and the sun no longer shines through the walls on Medium and Low.
+- Lighter fog and smoke on lower settings, and about 65 MB less texture memory, which helps on Quest.
+- Menus pop open with new button sounds, the Tab menu opens closer, and music, ambience and kitchen sounds start a little quieter.
+- The extinguisher has its own spray sound, and How to play has a Recipes topic.
+- Lots of smaller fixes.
+
 ## Grand opening (December 2026)
 
 ![Kitchen Mayhem](images/1.png)
