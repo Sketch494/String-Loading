@@ -29,6 +29,8 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - **Two more cutting boards** on the prep island.
 - **The prep trays and the spare trays on the dish shelf move now**, the same way as the boards. With both hands empty, the tooltip shows how. In VR, gripping an empty board or tray moves it instead of grabbing the knife beside it.
 - **Burgers are named after what's on them**, on the tickets too: a cheeseburger with lettuce and tomato, and every extra patty makes it bigger, from a double all the way up to a sextuple.
+- **Metal in the microwave sparks, then goes bang.** Put a pan, pot, knife, spatula or spoon in the microwave and shut the door: it crackles and sparks for a few seconds, then blows the door open, and the item goes back to its shelf. *Requested by Midnight.*
+- **You can see into the microwave now.** It has a glass window and a light inside, and the plate turns whatever's on it while it runs. It sounds like a real microwave too.
 
 ### Money
 - **Payday pays out again.** What the tables pay waits as Today's takings and lands in the restaurant's money at payday. The shop can spend it if the restaurant's own money runs out first.
