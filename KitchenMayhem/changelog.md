@@ -12,6 +12,65 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Storm season (December 9, 2026)
+
+### Fog, thunderstorms and hurricanes
+- **Morning fog**: some mornings a thick fog rolls in just after sunrise and lifts before noon. The street fades into it, even from inside.
+- **Thunderstorms**: dark clouds racing past, heavy rain blown sideways by the wind, and lightning. Every flash lights up the restaurant through the windows, and the thunder comes after it: right away when it struck close, later and rumbling when it was far off. Some rain showers turn into thunderstorms too.
+- **Hurricanes** (a small chance on any day): a gale, rain coming in sideways, leaves and paper flying past and a green-grey sky.
+  - While the restaurant is open, everyone out on the street rushes in to shelter. The place fills up and stays full until the hurricane has passed. Only a few of them order.
+  - The power can go off and on while it lasts, sometimes for a few seconds, sometimes longer. Ovens and stoves stop while it's out. Everything goes back to normal once the hurricane has passed.
+- You can hear the wind outside, and in a hurricane the windows rattle inside.
+- Everyone in the instance sees the same weather at the same time, late joiners too.
+
+### Roleplay mode
+- With roleplay mode on, Extras > Host has three new switches next to Rain and Power: **Fog**, **Thunderstorm** and **Hurricane**.
+
+### In the kitchen
+- **Two more frying pans** on the dish shelf, five in all.
+
+## Rody comes to dinner (December 9, 2026)
+
+### New extra: Let It Burn
+- **Let It Burn** (1000 Credits, in Extras): when the host switches it on, a kitchen fire left burning for a minute spreads to the whole restaurant, starting from where it was. Everyone gets a warning 15 seconds before.
+- The fire runs through the building, the smoke comes down and beams fall, with the burn-down's music. Nobody is moved or stopped from playing, and **nothing is lost**: no progress is reset.
+- The roof doesn't come down. Instead, parts of it give way and the fire burns itself out. The restaurant stays burnt and closed for 30 seconds, then goes back to normal.
+- Once it has burnt, the host can switch it on again after 15 minutes.
+
+### Extras for everybody
+- **You don't have to be the host to use your extras.** Anyone who owns a switch extra (Bottomless Bin Bags, Flood to the Rafters, Deep Fry Everything, The Big Freeze, Let It Burn) can switch it on for the whole instance from Extras > Host. Their name shows under the switch.
+- Only whoever switched it on, or the host, can switch it off. The host can also keep an extra off for everybody, and press it again to let everyone use it.
+- Every change pops up at the top of the screen, and goes in the VRChat log: who switched what on or off.
+- Roleplay mode works the same way: whoever turned it on, or the host, can change it.
+
+### The store TV
+- **A new TV in the kitchen**, next to the order screen, shows what's in the Kitchen Mayhem store: what's **new**, the **best deals**, and picks **for you**.
+- It's different for everyone. It never shows what you already have, and it picks from what goes with your extras and tags (got a restaurant deed? it shows the next one up). Chef de Cuisine shows how much the extras you don't have would cost on their own.
+- Buy something and it updates straight away. Press **Get it** to open it in VRChat's store, or use the arrows to look through.
+
+### A guest from the sewer
+- **Rody the rat**, named by John VRChat, now and then comes up from the sewer, hops up onto a table and orders a **gunk burger**. It doesn't happen often, so keep an eye out.
+- **Gunk burgers:** clean the gunk out of a clogged floor drain and fry it on the griddle or in a pan. It turns into a gunk patty. Put it between two buns and take it to his table.
+- Rody always tips **$25**. There's a new hidden achievement for being there when he gets his burger: 34 achievements in all.
+
+### Christmas
+- **10x pay on Christmas Eve and Christmas Day.** On December 24 and 25 the tables pay ten times as much. The order screen shows it.
+- **It snows while Santa is in.** When he walks in it starts snowing outside (rain turns to snow), and it settles on the street and in the yard until he leaves.
+- **Kicking out Santa or Crust is a 3-second hold** now, so nobody throws them out by mistake. The tooltip counts up while you hold.
+
+### In the restaurant
+- **The bin men come when the host closes up**, so the dumpster is empty for the next day.
+- **VRChat Credits buttons on the shop TV's Restaurant tab**, under each restaurant. Get its deed and it's yours for keeps.
+- **Cookies stack flat** instead of floating on top of each other, and on a plate they lie side by side.
+- **The inspector comes round more.** On top of his usual days, he now comes once your restaurant has been open long enough since his last visit: about 40 minutes at 4 or 5 stars, 25 at 2 or 3, 12 at 1 star (prep time doesn't count, and it adds up over every time you host). A restaurant he has never inspected gets its first visit after about 6 minutes open.
+
+### Money
+- **The bank's food loan only steps in when you're really stuck:** nothing on your menu can be made, and the restaurant's money, today's takings, the cash waiting on tables and what the tables eating now will pay can't buy the food for it. If you can still cook something, or the money for it is coming, you buy it yourself.
+- When it does step in, it sends the food for one dish (the one that gets you earning again for the least), your own money pays what it can, and the bank lends only the rest.
+
+### Phones
+- **Buttons for phones and tablets.** On the right of the screen: **Menu** opens the menu, **Use** is the click, and **Put down** is the second button (hold it on Santa or Crust to kick them out). A dot in the middle shows what you're aiming at. Phones still aren't fully supported, but the basics all work.
+
 ## Kitchen Mayhem Christmas (December 8, 2026)
 
 ![Kitchen Mayhem Christmas](images/3.png)
