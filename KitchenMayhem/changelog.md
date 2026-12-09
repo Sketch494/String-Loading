@@ -12,6 +12,17 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Phone buttons (December 9, 2026)
+
+### Phones
+- **The phone buttons now show up.** They were missing on phones in the last update. They now appear on every Android and iOS phone (not in VR).
+- **They look just like VRChat's own buttons**: the same size and look, in a column above VRChat's menu button, clear of the jump button and your avatar picture. No words on them:
+  - The **chef's hat** (top, small) opens the menu.
+  - The **mouse with its right button lit** is the right click: put things down, and hold it on Santa or Crust to kick them out.
+  - The **mouse with its left button lit** (nearest your thumb) is the left click.
+- They fit any phone screen, and VRChat's own dot in the middle of the screen shows what you're aiming at.
+- On a phone, the welcome message now says to tap the top button on the right for How to play.
+
 ## Storm season (December 9, 2026)
 
 ### Fog, thunderstorms and hurricanes
