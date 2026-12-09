@@ -12,6 +12,34 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Kitchen Mayhem Christmas (December 8, 2026)
+
+![Kitchen Mayhem Christmas](images/3.png)
+
+### Santa is in town
+- From now until **January 5th**, Santa may walk into your restaurant while you're open, sit down and order. There's about a 60% chance he drops by each hour.
+- He orders **cookies**, or a burger and fries if cookies aren't on your menu.
+- Bring his food in time and everyone in the instance goes on his **Nice List**: 2% more pay, and nobody dines and dashes, for 30 minutes.
+- Kick him out, or put the wrong dish on his table three times, and everyone goes on his **Naughty List**: 2% less pay for 20 minutes, and he takes longer to come back.
+- The first time he visits your restaurant he brings the host a present: **$200** for the restaurant, and every food you own restocked.
+- The order screen shows which list you're on and how long is left. He has plenty to say, so listen out for him.
+
+### In the kitchen
+- **Carry piles of plates.** Use the second button on the top of a pile of empty plates or bowls (the tooltip shows which) to take up to 4 at once, all clean or all dirty.
+- **Two more cutting boards** on the prep island.
+- **The prep trays and the spare trays on the dish shelf move now**, the same way as the boards. With both hands empty, the tooltip shows how. In VR, gripping an empty board or tray moves it instead of grabbing the knife beside it.
+- **Burgers are named after what's on them**, on the tickets too: a cheeseburger with lettuce and tomato, and every extra patty makes it bigger, from a double all the way up to a sextuple.
+
+### Money
+- **Payday pays out again.** What the tables pay waits as Today's takings and lands in the restaurant's money at payday. The shop can spend it if the restaurant's own money runs out first.
+- The bank's food loan no longer sends food for dishes you've taken off the menu.
+
+### Fixes and tweaks
+- Your job card and the notices at the top of the screen no longer sit on top of each other, and the "press Ready" reminder doesn't show once you're on the shift.
+- The job card lost its yellow bar.
+- The supporters board fits 100 names, and a full board writes them out faster.
+- Tags can sit twice as high over your head.
+
 ## Meet Crust (December 8, 2026)
 
 ### A new regular
