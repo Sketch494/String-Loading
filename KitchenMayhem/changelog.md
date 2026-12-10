@@ -12,6 +12,18 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Room for 10 (December 9, 2026)
+
+### Up to 10 players
+- **Up to 10 people can work a shift now** (it was 6). The order TV has room for everyone: 10 names in the crew bar, and the "Who's working?" list in two columns.
+- **An even split**: half the crew are chefs and half are waiters. With an odd number, the extra job is a chef or a waiter at random each shift.
+- **Came in while the restaurant is open?** You get a job straight away, picked at random from the jobs that need people. No more waiting for the host to close and open again.
+  - If the host has locked the roles, you can only do your own job, like everyone else on the crew.
+- **More players, more customers**: from 5 players up, more guests come in, and they come in sooner. With 10 players it's about twice as busy.
+
+### Phones
+- **Phone players can move the cutting boards and trays**: hold the left click button on an empty board or tray for 5 seconds, then tap it again on a worktop to put it down.
+
 ## Phone buttons (December 9, 2026)
 
 ### Phones
