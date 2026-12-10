@@ -21,6 +21,8 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 
 ![The Rat Uprising](images/5.png)
 
+![Kitchen Mayhem | Rat Uprising](https://www.youtube.com/watch?v=xO4VMrY8uI8)
+
 ### A new extra: The Rat Uprising
 - **A story extra for 1,000 Credits** in the Extras tab.
 - **It's a switch, like the other extras**: anybody who owns it can switch it on for everybody in **Extras > Host**, and the host can switch it off.
