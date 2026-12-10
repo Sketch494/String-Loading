@@ -12,6 +12,31 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Pass it on (December 10, 2026)
+
+### Hand things to friends
+- **Hand a dish to a friend** (idea by NesTea): hold something and look at another player (in VR, hold it out to them), then hold the click for 3 seconds (in VR, the trigger). It goes straight into their free hand.
+
+### Kick out anyone
+- **Every guest can be kicked out now**, not just Santa and Crust. Hold the button for 3 seconds while they wait to order or wait for their food, and the whole table leaves without paying.
+  - Your hands have to be empty, so a dish still goes down on the table in front of them.
+- **Or hit them on the head with a pan or the trash bag.** On desktop and phones, hold the pan or bag, look right at their head and click. In VR, swing it into their head.
+- **Hit another player on the head with a pan** and they see stars for a few seconds. The trash bag is softer.
+- **Don't want to be hit?** Turn off **Pan fights** in Settings. Other players' pans won't do anything to you, and yours will only hit guests.
+
+### Kitchen
+- **Steaks stack like patties**: up to 8, all raw or all cooked. Take them off the stack one at a time to cook them.
+- **A note goes up over the sink when the sewer backs up**, saying how to fix it.
+- **The yard drain** tells you it's for old fryer oil when you look at it, like the other tooltips.
+- **The shop TV shows the real day and time.** It always said Day 1, 08:00.
+
+### Off the Clock
+- **Only the host can switch Off the Clock (roleplay mode) on and off**, and only the host sets the time, rain, power and weather while it's on.
+- **Your food comes back.** The food out in the kitchen when Off the Clock goes on is put away, and comes back where it was when it goes off. Before, all of it was lost.
+
+### Crust
+- Crust never forgets a face.
+
 ## Room for 10 (December 9, 2026)
 
 ### Up to 10 players
