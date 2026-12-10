@@ -17,6 +17,63 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## The Rat Uprising (December 10, 2026)
+
+![The Rat Uprising](images/5.png)
+
+### A new extra: The Rat Uprising
+- **A story extra for 1,000 Credits** in the Extras tab.
+- **It's a switch, like the other extras**: anybody who owns it can switch it on for everybody in **Extras > Host**, and the host can switch it off.
+- While it's off the sewer rats are still too quick to catch. Switch it off in the middle of the story and the story ends and the dishes are clean again.
+
+### Catch a rat
+- **The rats in the sewer can be caught now.** Look at one and click to grab it. It squeaks in your hand.
+- **Put it on a cutting board and chop it** into a rat ball.
+- **Fry the rat ball** in the fryer, or **press it into a patty on the board** and cook it on the griddle for a rat burger.
+- A rat you drop anywhere but a board runs home.
+
+### Never serve rat
+- **Serve a rat dish to a customer** and every guest in the restaurant screams and runs out.
+- **Then the rats take over.** They pour out of the drains, the dumpster and the manhole and run all over the floor, the worktops and the tables (12 on Quest, 20 on PC).
+  - The restaurant is a **1-star place** until you fix it. No guests come in and the inspector stays away.
+  - The rats run over every clean dish, so scrubbing is no use.
+  - The manhole stays open and you can hear chanting from below.
+- After a minute a ticket comes up on the order TV: **COME DOWN**.
+
+### Rody's speech
+- **Go down into the sewer** and Rody, standing on a heap of rubbish in the light, gives the rats a speech, with subtitles.
+- The bad air down there waits while he talks.
+- Then the rats dive into the whirlpool. It glows green and pulls harder: **jump in after them**.
+
+### The Old Sewer
+- **The whirlpool pulls you under**, an old TV switches on, and you come up in a place of its own **in the style of an old PlayStation game**: low resolution, wobbly corners, a few colours and dithering.
+  - **On a desktop screen it's an old TV's 4:3 picture**, with black at the sides.
+  - **The music down there is 8-bit** too.
+  - Don't like it, or does it make you feel sick? Turn off **PS1 screen** in Settings.
+- **A flooded tunnel, a maze of pipes** (follow the arrows) and **Rody's throne room**, where he sits on a pile of plates and cups with a mop for a sceptre.
+- Fall somewhere and you're back where you came in.
+- **To get back out, jump into the Old Sewer's own whirlpool**, or climb into the pipe in the throne room.
+
+### Up the ladder
+- **The ladder in the Old Sewer goes up to what's left of the restaurant**: burnt out and dark, with holes in the roof, the night sky through them and embers glowing on the floor.
+- Nothing to cook and nothing on the screens, just a place to look around (with 8-bit music of its own).
+- **The open manhole in the yard** takes you back down.
+
+### The Forgiveness Burger
+- **Talk to Rody** and he tells you what he wants: a burger as full of **fried gunk and cheese** as a burger can hold.
+- **No lettuce.** Really.
+- Bring it to him and he decides. Not good enough, and it goes in the water: try again.
+- **Good enough and he forgives you**: the rats go home, the dishes are clean, the stars come back, and he pays a tip of **$50, $100 or $250** depending on the burger.
+
+### After that
+- **Two new achievements**: Gary's Revenge and Gary Would Be Proud.
+- **Rody visits three times as often** once anybody in the instance has been forgiven, and he says hello.
+- **Something new stands in the sewer** after you're forgiven.
+- A burn-down ends the story too. Nothing is lost.
+
+### Fixes
+- **A change log video can be played again** after it ends.
+
 ## Pass it on (December 10, 2026)
 
 ![Pass it on](images/4.png)
