@@ -9,10 +9,17 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
   to 16.png, at most 2048 x 2048. They load through GitHub Pages, which has to be on for this repository (VRChat only loads pictures
   from *.github.io). The same files in ChangeLog/images in the Unity project are built into the world and show even without Pages
   (Kitchen Cooks > Build change log pictures).
+- Videos on their own line, like pictures: ![caption](https://www.youtube.com/watch?v=...). YouTube plays for everybody (Vimeo and
+  Twitch work too; other sites need "Allow Untrusted URLs"). VRChat only plays links a world was uploaded with, so put the video
+  line in ChangeLog/changelog.md in the Unity project too before uploading (Kitchen Cooks > Build change log videos picks them up).
+  A video that is only online shows "This video plays after the next world update". Players can play it in the menu, make it
+  full screen, or put it on the store TV in the kitchen for everybody.
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
 ## Pass it on (December 10, 2026)
+
+![Pass it on](images/4.png)
 
 ### Hand things to friends
 - **Hand a dish to a friend** (idea by NesTea): hold something and look at another player (in VR, hold it out to them), then hold the click for 3 seconds (in VR, the trigger). It goes straight into their free hand.
@@ -36,6 +43,9 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 
 ### Crust
 - Crust never forgets a face.
+
+### Change log
+- **Updates can have videos now**, next to their pictures. Press Play to watch one in the menu, Full screen to fill the whole menu with it, or On the TV to put it on the store TV in the kitchen for everybody. Anybody can stop it there.
 
 ## Room for 10 (December 9, 2026)
 
