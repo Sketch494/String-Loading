@@ -13,9 +13,37 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
   Twitch work too; other sites need "Allow Untrusted URLs"). VRChat only plays links a world was uploaded with, so put the video
   line in ChangeLog/changelog.md in the Unity project too before uploading (Kitchen Cooks > Build change log videos picks them up).
   A video that is only online shows "This video plays after the next world update". Players can play it in the menu, make it
-  full screen, or put it on the store TV in the kitchen for everybody.
+  full screen, or put it on the order screen in the kitchen for everybody (unless the host turned casting off).
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
+
+## A gift a day (December 12, 2026)
+
+### Daily gift
+- **Your restaurant gets a present every day you come in.** What's in it is random: some money, full shelves (every food you own, restocked) or, if you're lucky, the **$500 jackpot**.
+- **Come back the next day to build a streak.** Each day in a row makes gifts of money 10% bigger, up to day 7, and every 7th day adds a **$100 bonus**.
+- **In somebody else's restaurant?** Your gift is saved for your own, and it's there the next time you host.
+
+### The Kitchen Mayhem store
+- **The store TV is a real shop front now.** Every extra and every tag is on it at once, with its picture and price.
+- **Press one** to read what it does, and press **Get it** to open it in VRChat's store.
+- It says **Owned** on what you already have, and **New** on what just came out.
+- **It's bigger, at eye level, and next to the staff door.** The food shop's TV moved to the other side of the order screen.
+
+### Videos on the order screen
+- **On the TV now plays a change log video on the order screen**, for everybody. It covers the tickets until it ends or somebody presses Stop.
+- **The host can turn casting off**: press **Casting** under Lock roles on the order screen while you're closed, or **Turn casting off** on the video. Nobody can put a video on until the host turns it back on.
+
+### Christmas
+- **All new Christmas decorations**: a big tree with presents, garlands and bows, string lights around every window and across the ceiling, frost on the glass, and lights in the yard and over the streets. Already bought Christmas on the Decor tab? You have the new set.
+- **It snows outside while they're up.** Snow lies on the street, the roofs and the yard, and rain falls as snow.
+- The lights twinkle, glow brighter at night, and the ones inside go out in a power cut.
+
+### Pan fights
+- **No more being hit over and over.** Once a pan or trash bag hits you, nobody can hit you again for 6 seconds. After hitting a player, you wait 4 seconds before you can hit another one. Guests can still be hit as fast as before.
+
+### How to play
+- **Rewritten from top to bottom**, with 14 topics. New ones: the shop, reviews and the inspector, cooking tips, storms and floods, visitors, and extras and tags.
 
 ## The Rat Uprising (December 10, 2026)
 
