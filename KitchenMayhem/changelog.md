@@ -17,7 +17,39 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Hands full (December 12, 2026)
+
+### Burgers and plates
+- **Take the top off a finished burger** to add something you forgot or take a layer out.
+  - On a plate: click it with a knife, a spatula or whatever you want to add.
+  - By itself: right click it with an empty hand (in VR, the trigger).
+- **Put food on a plate you're holding.** Hold the plate in one hand and bring the food to it with the other. Burger layers work too.
+
+### Which table is it for?
+- **The heart over a table pulses when you come close with its food**, and beats harder the closer you get. Carrying two dishes in VR? The hand holding the right one buzzes.
+
+### More pots
+- **Three more pots**, on the bottom shelf under the pans. They come with the recipes that need one, like the others.
+
+### Rats and ladders
+- **You can put a rat down** now, anywhere you like. It sits there for about 20 seconds, then runs home.
+- **Ladders are easier to grab in VR.** Reach toward one, or look at it and grip.
+
+### Menu key
+- **Pick your own key for the menu** in Settings, under **Menu key**. Keys VRChat uses itself can't be picked.
+
+### Crust
+- **Get his order exactly right** and he tips at least **$50**.
+- **A new secret achievement.** You'll need a pan.
+
+### Fixes
+- **Every topic in How to play opens** when you press it.
+- **Rain doesn't show through** hearts, dish icons and name tags any more.
+- **The food shop's TV shows your restaurant's money again.** It said $0.00 to everybody.
+
 ## A gift a day (December 12, 2026)
+
+![A gift a day](images/6.png)
 
 ### Daily gift
 - **Your restaurant gets a present every day you come in.** What's in it is random: some money, full shelves (every food you own, restocked) or, if you're lucky, the **$500 jackpot**.
@@ -29,6 +61,8 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - **Press one** to read what it does, and press **Get it** to open it in VRChat's store.
 - It says **Owned** on what you already have, and **New** on what just came out.
 - **It's bigger, at eye level, and next to the staff door.** The food shop's TV moved to the other side of the order screen.
+
+![The new store TV](images/7.png)
 
 ### Videos on the order screen
 - **On the TV now plays a change log video on the order screen**, for everybody. It covers the tickets until it ends or somebody presses Stop.
