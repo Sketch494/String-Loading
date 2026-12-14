@@ -17,7 +17,75 @@ Shown in the world's menu (Change log tab), newest first. The world loads this f
 - Anything above the first "## " and anything in these comment marks is not shown in the game.
 -->
 
+## Shopow minds their manners (December 14, 2026)
+
+### Shopow orders again
+- **Fixed Shopow skipping their order and going straight to the kitchen.** It happened when the restaurant was full, or when somebody had booped them three times (that throws them out) the visit before.
+- **Shopow helping themselves to a burger is a rare thing now.** Too slow? Most of the time they just get up and leave. Threw them out last time? Most of the time they let it go and order like always.
+
+### Phones
+- **Fixed an invisible wall in the middle of the restaurant.** Only phones and tablets had it, right across the dining room. You can walk all the way through again.
+
+### Tables
+- **Nothing hovers over the tables anymore.** Plates stand right on the table and the food lies right on its plate, for Shopow and every other guest.
+
+## Shopow speaks (December 13, 2026)
+
+### Shopow's own voice
+- **Shopow recorded their own lines.** They tell you what they want, chat while they wait, and let you know when the food is wrong.
+- **They know some people.** Come near their table and see if Shopow has something to say to you.
+
+### Three orders
+- **Shopow's order comes in up to three parts now**, one after the other. Take each one at the table:
+  - **First:** a burger with three patties, cheese, lettuce and tomato, and fries.
+  - **Seconds:** steak and rice.
+  - **Last:** a burger with five patties and cheese, and a steak on the side.
+- **They only ask for what's on your menu.** No steak or rice yet? Then it's just the first one.
+
+### The reward
+- **Bring everything in time and Shopow leaves an extra tip.**
+- **Shopow only helps in the kitchen when it's really needed now:** a drain is about to block, you're almost out of clean plates, a food on your menu has run out, or burgers are late and there's no patty ready.
+
+## Shopow's big order (December 13, 2026)
+
+### Shopow
+- **Shopow orders now, and it's a hard one:** two or three big burgers with everything on them. Click Shopow to take the order.
+  - **Bring it in time** and Shopow helps out in the kitchen for about a minute: washing up, clearing the drains, frying patties or filling the shelves.
+  - **Bring the wrong dish** and Shopow lets it go once. Do it again and they leave the restaurant.
+  - **Too slow, or threw them out last time?** Then Shopow trots into the kitchen and makes a burger out of your food.
+- **All new movements.** Shopow walks, trots, jumps up to the table, cooks, eats, washes, stretches and nods off.
+
+### Egg fights
+- **Throw an egg at somebody.** Look at them with a raw egg in your hand and right click, or in VR just throw it. Turn it off in Settings, like pan fights.
+
+### Catch them before they run
+- **Somebody about to leave without paying gets a running icon** for 10 seconds. Hit them with a pan in time and they pay, with a little extra. There's an achievement for it too.
+
+### In the kitchen
+- **More food out at once:** 72 pieces instead of 40.
+- **Storage holds 52 of each food** instead of 40.
+- **Up to 12 small things on one tray**, like eggs.
+- **Four more bowls.**
+- **Onion rings can go on a table without a plate**, like fries.
+- **Food can't be stacked while it's cooking.** Cheese on a patty still works.
+- **The host's cutting boards and trays stay where they put them.** They're back in the same places the next time they host.
+- **Somebody left with food out?** What they didn't use goes back into storage.
+
+### Videos on the kitchen TV
+- **Point at the TV** for the video's buttons: hide it, show it again and set how loud it is, just for you.
+- **Movie Night** is a new extra: paste a video link and it plays on the kitchen TV for everybody. The host can keep it off.
+
+### Store
+- **Kitchen cash** for your own restaurant, in three sizes. A fire never takes what you haven't spent.
+
+### Fixes
+- **No more raindrops running down your view in VR.**
+- **Open doors and fridges don't block your way** any more.
+- **Warnings in the kitchen are "!" bubbles now**, like the ones over the tables.
+
 ## Hands full (December 12, 2026)
+
+![Hands full](images/8.png)
 
 ### Burgers and plates
 - **Take the top off a finished burger** to add something you forgot or take a layer out.
